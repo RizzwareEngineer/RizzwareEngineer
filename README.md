@@ -1,5 +1,5 @@
 > [!IMPORTANT]
-> Currently, Member of Technical Staff @ [Harper (YC W25)](https://www.harperinsure.com/)
+> Currently, Senior Product Engineer @ [Harper (YC W25)](https://www.harperinsure.com/)
 > 
 > Previously, Software Engineer @ Meta
 > 
