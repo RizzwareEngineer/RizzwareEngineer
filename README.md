@@ -1,9 +1,9 @@
 > [!IMPORTANT]
-> Currently, Senior Product Engineer @ [Harper (YC W25)](https://www.harperinsure.com/)
+> Senior Product Engineer @ [Harper (YC W25)](https://www.harperinsure.com/) - built AI Agents to accelerate our sales team.
 > 
-> Previously, Software Engineer @ Meta
+> Software Engineer @ Meta - improved ad content recommendation systems for Facebook & Instagram. 
 > 
-> LLMs, AI/ML Infrastructure, content recommendation systems, & everything open source AI
+> FDE, Agents, Applied AI, LLMs.
 
 > [!NOTE]
 > Building Whetstone - a platform to sharpen your trades on prediction markets.
