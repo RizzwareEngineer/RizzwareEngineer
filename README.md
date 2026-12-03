@@ -1,5 +1,5 @@
 > [!IMPORTANT]
-> Member of Technical Staff @ TBD
+> Member of Technical Staff @ ﹖
 >
 > Member of Technical Staff @ [Harper (YC W25)](https://www.harperinsure.com/) - built AI agents to accelerate the sales team.
 > 
